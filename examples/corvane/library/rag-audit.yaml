@@ -1,0 +1,18 @@
+# Settings for auditing the Corvane Life policy library (synthetic).
+# as_of fixes the audit date so the example gives the same result on any day.
+as_of: 2026-12-01
+required_metadata: [owner, source]
+owners:
+  - Claims Operations
+  - Underwriting Standards
+  - Customer Experience
+  - Product Management
+  - Financial Crime
+  - People Team
+  - Compliance
+max_age_days: 730
+unused_days: 90
+near_duplicate_threshold: 0.8
+# Shared mailboxes and the published helpline are not personal data.
+pii_allow:
+  - "@corvane-life\\.example$"
